@@ -1,0 +1,7 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+#sidebar-wrapper .list-group-item { border: none; transition: 0.3s; }
+#sidebar-wrapper .list-group-item:hover { background-color: #343a40 !important; color: #0d6efd !important; }
+.card { transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.badge { padding: 8px 12px; border-radius: 6px; }
+.navbar-brand { font-size: 1.5rem; letter-spacing: 1px; }
